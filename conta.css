@@ -1,0 +1,142 @@
+
+body {
+    background: linear-gradient(135deg, #000000, #000000);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.container {
+    max-width: 800px;
+}
+
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+.card-header {
+    background: linear-gradient(135deg, #f86504ff, #ff0000);
+    color: white;
+    padding: 30px 20px;
+}
+
+.card-header h2 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.card-body {
+    background-color: #fff;
+    padding: 40px 30px;
+}
+
+.table {
+    margin-top: 15px;
+}
+
+.table th {
+    background-color: #f7f9fc;
+    width: 40%;
+    font-weight: 600;
+}
+
+.table td {
+    color: #555;
+}
+
+.table th, .table td {
+    vertical-align: middle !important;
+    padding: 15px;
+}
+
+
+.btn {
+    border-radius: 30px;
+    padding: 10px 25px;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    border: none;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    transform: scale(1.05);
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media (max-width: 768px) {
+    .card-body {
+        padding: 25px 15px;
+    }
+
+    .card-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+
+.table-bordered {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-bordered th, .table-bordered td {
+    border-color: #dee2e6 !important;
+}
+
+
+.table tbody tr:hover {
+    background-color: #f1f3f8;
+    transition: background-color 0.3s;
+}
+
+
+.card-body h4 {
+    color: black;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+
+.card {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
